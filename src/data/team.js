@@ -41,6 +41,15 @@ export const team = [
     linkedin: 'https://www.linkedin.com/in/jasim-adnan-/',
   },
   {
+    slug: 'rabil-abdul-rahiman',
+    name: 'Rabil Abdul Rahiman',
+    title: 'General Manager',
+    photo: '/teams/people/rabil-abdul-rahiman.jpg',
+    email: 'Rabil@omnisource.global',
+    phone: '+971509345234',
+    linkedin: 'https://www.linkedin.com', // TODO: profile URL
+  },
+  {
     slug: 'surak-abbas',
     name: 'Surak Abbas',
     title: 'Operations Executive',
